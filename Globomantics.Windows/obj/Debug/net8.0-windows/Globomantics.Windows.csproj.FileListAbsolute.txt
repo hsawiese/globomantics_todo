@@ -1,0 +1,8 @@
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Windows\obj\Debug\net8.0-windows\Globomantics.Windows.csproj.AssemblyReference.cache
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Windows\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Windows\obj\Debug\net8.0-windows\UserControls\BugControl.g.cs
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Windows\obj\Debug\net8.0-windows\UserControls\FeatureControl.g.cs
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Windows\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Windows\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Windows\obj\Debug\net8.0-windows\Globomantics.Windows_MarkupCompile.cache
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Windows\obj\Debug\net8.0-windows\Globomantics.Windows_MarkupCompile.lref

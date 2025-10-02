@@ -1,0 +1,11 @@
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Domain\bin\Debug\net8.0\Globomantics.Domain.deps.json
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Domain\bin\Debug\net8.0\Globomantics.Domain.dll
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Domain\bin\Debug\net8.0\Globomantics.Domain.pdb
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Domain\obj\Debug\net8.0\Globomantics.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Domain\obj\Debug\net8.0\Globomantics.Domain.AssemblyInfoInputs.cache
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Domain\obj\Debug\net8.0\Globomantics.Domain.AssemblyInfo.cs
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Domain\obj\Debug\net8.0\Globomantics.Domain.csproj.CoreCompileInputs.cache
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Domain\obj\Debug\net8.0\Globomantics.Domain.dll
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Domain\obj\Debug\net8.0\refint\Globomantics.Domain.dll
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Domain\obj\Debug\net8.0\Globomantics.Domain.pdb
+C:\Users\awiese\Downloads\c-sharp-10-building-real-world-application\02\demos\Start_Here\Globomantics.Domain\obj\Debug\net8.0\ref\Globomantics.Domain.dll

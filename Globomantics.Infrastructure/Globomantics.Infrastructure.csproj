@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Globomantics.Domain\Globomantics.Domain.csproj" />
+    <ProjectReference Include="..\Globomantics.Windows\Globomantics.Windows.csproj" />
+  </ItemGroup>
+
+</Project>

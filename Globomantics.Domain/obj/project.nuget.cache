@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "uGD2JFS3Pkk=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\awiese\\Downloads\\c-sharp-10-building-real-world-application\\02\\demos\\Start_Here\\Globomantics.Domain\\Globomantics.Domain.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project 'C:\\Users\\awiese\\Downloads\\c-sharp-10-building-real-world-application\\02\\demos\\Start_Here\\Globomantics.Domain\\Globomantics.Infrastructure.csproj'. Check that the project reference is valid and that the project file exists.",
+      "libraryId": "C:\\Users\\awiese\\Downloads\\c-sharp-10-building-real-world-application\\02\\demos\\Start_Here\\Globomantics.Domain\\Globomantics.Infrastructure.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}
